@@ -47,59 +47,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="games" className="w-full py-12 md:py-24 lg:py-32">
-        <div className="container px-4 md:px-6">
-          <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            <div className="space-y-2">
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Megah5 Games</h2>
-              <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Search, filter, and find the perfect game for your mood.
-              </p>
-            </div>
-          </div>
-          <div className="mx-auto max-w-5xl py-12">
-            <div className="flex flex-col md:flex-row gap-4 mb-8">
-              <div className="relative flex-grow">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground"
-                >
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <path d="m21 21-4.3-4.3"></path>
-                </svg>
-                <Input
-                  type="search"
-                  placeholder="Search games by title..."
-                  className="w-full pl-10"
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                  aria-label="Search games by title"
-                />
-              </div>
-            </div>
-            {filteredGames.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                {filteredGames.map((game: Game) => (
-                  <GameCard key={game.id} game={game} />
-                ))}
-              </div>
-            ) : (
-              <div className="text-center py-16">
-                <p className="text-lg text-muted-foreground">No games found. Try a different search.</p>
-              </div>
-            )}
-          </div>
-        </div>
-      </section>
-
       <Separator className="my-12" />
 
       <section id="faq" className="w-full py-12 md:py-24 lg:py-32">
