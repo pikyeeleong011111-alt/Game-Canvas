@@ -56,13 +56,14 @@ export function GameCard({ game, isFeatured = false }: GameCardProps) {
           data-ai-hint={`${game.genre.toLowerCase()} game`}
         />
         <Badge 
+          variant={
+            game.genre === 'Action' ? 'destructive' : 
+            game.genre === 'Puzzle' ? 'default' :
+            game.genre === 'Strategy' ? 'secondary' :
+            'outline'
+          }
           className={cn(
-            "absolute top-2 right-2",
-            game.genre === 'Action' && 'bg-red-500',
-            game.genre === 'Puzzle' && 'bg-blue-500',
-            game.genre === 'Strategy' && 'bg-green-500',
-            game.genre === 'Adventure' && 'bg-yellow-500',
-            "text-white"
+            "absolute top-2 right-2"
           )}
         >
           {game.genre}
