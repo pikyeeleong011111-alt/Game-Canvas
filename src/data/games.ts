@@ -909,4 +909,46 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     slug: 'lost-island',
     thumbnail: 'https://placehold.co/200x200.png',
   },
+  {
+    id: 146,
+    title: 'Sword of Khans',
+    slug: 'sword-of-khans',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 147,
+    title: 'Razor Shark',
+    slug: 'razor-shark',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 148,
+    title: 'Emperor Gate',
+    slug: 'emperor-gate',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 149,
+    title: 'Japan Fortune',
+    slug: 'japan-fortune',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 150,
+    title: 'Jin Chan\'s Pond of Riches',
+    slug: 'jin-chans-pond-of-riches',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 151,
+    title: 'Chinese Lion',
+    slug: 'chinese-lion',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 152,
+    title: 'Ivan and the Immortal King',
+    slug: 'ivan-and-the-immortal-king',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
 ]
