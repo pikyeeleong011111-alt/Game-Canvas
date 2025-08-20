@@ -4,10 +4,11 @@ import { useState, useMemo } from "react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { GameCard } from "@/components/game-card";
-import { games } from "@/data/games";
+import { games, newGames } from "@/data/games";
 import type { Game } from "@/data/games";
 import { Separator } from "@/components/ui/separator";
 import { Faq } from "@/components/faq";
+import { SimpleGameCard } from "@/components/simple-game-card";
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState("");
@@ -44,6 +45,19 @@ export default function Home() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="w-full py-12 md:py-24 lg:py-32">
+        <div className="container px-4 md:px-6">
+            <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+                <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Megah5 Games</h2>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
+                {newGames.map(game => (
+                    <SimpleGameCard key={game.id} game={game} />
+                ))}
+            </div>
         </div>
       </section>
 

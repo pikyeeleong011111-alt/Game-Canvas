@@ -4,7 +4,7 @@ export interface Game {
   slug: string;
   description: string;
   thumbnail: string;
-  genre: 'Puzzle' | 'Action' | 'Strategy' | 'Adventure';
+  genre: 'Puzzle' | 'Action' | 'Strategy' | 'Adventure' | 'Slots';
   platform: 'Mobile' | 'Desktop' | 'Cross-platform';
 }
 
@@ -91,3 +91,42 @@ export const games: Game[] = [
     platform: 'Mobile',
   },
 ];
+
+export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
+  {
+    id: 10,
+    title: 'Beast of Wealth',
+    slug: 'beast-of-wealth',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 11,
+    title: 'Boxing Showdown',
+    slug: 'boxing-showdown',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 12,
+    title: 'Cleopatra',
+    slug: 'cleopatra',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 13,
+    title: 'Dolphin Reef',
+    slug: 'dolphin-reef',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 14,
+    title: 'Dragon Strike',
+    slug: 'dragon-strike',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 15,
+    title: 'Boy King\'s Treasure',
+    slug: 'boy-kings-treasure',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+]
