@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Button } from "./ui/button";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Menu } from "lucide-react";
 
 export function Header() {
   return (
@@ -16,9 +18,38 @@ export function Header() {
         </Link>
       </nav>
       <nav className="ml-auto flex gap-4 sm:gap-6 items-center">
-        <Button size="sm">
+        <Button size="sm" className="hidden md:flex">
           Join Now
         </Button>
+        <Sheet>
+          <SheetTrigger asChild>
+            <Button variant="outline" size="icon" className="md:hidden">
+              <Menu className="h-6 w-6" />
+              <span className="sr-only">Open navigation menu</span>
+            </Button>
+          </SheetTrigger>
+          <SheetContent side="right">
+            <div className="grid gap-4 py-6">
+              <Link
+                href="/about"
+                className="text-lg font-medium hover:underline underline-offset-4"
+                prefetch={false}
+              >
+                About Us
+              </Link>
+              <Link
+                href="/contact"
+                className="text-lg font-medium hover:underline underline-offset-4"
+                prefetch={false}
+              >
+                Contact Us
+              </Link>
+              <Button size="lg" className="mt-4">
+                Join Now
+              </Button>
+            </div>
+          </SheetContent>
+        </Sheet>
       </nav>
     </header>
   );
