@@ -29,7 +29,7 @@ export function GameCard({ game, isFeatured = false }: GameCardProps) {
   const handleShare = (platform: "twitter" | "facebook") => {
     const text = encodeURIComponent(`Check out this cool game: ${game.title}!`);
     const url = encodeURIComponent(
-      `https://game-canvas-example.com/game/${game.slug}`
+      `https://megah5-example.com/game/${game.slug}`
     );
 
     let shareUrl = "";

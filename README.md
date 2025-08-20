@@ -1,6 +1,6 @@
-# Game Canvas
+# MEGAH5
 
-This is a Next.js application for Game Canvas, a platform to showcase and discover MEGAH5 games.
+This is a Next.js application for MEGAH5, a platform to showcase and discover MEGAH5 games.
 
 ## Features
 
