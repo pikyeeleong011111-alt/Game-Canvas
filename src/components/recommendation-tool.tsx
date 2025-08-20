@@ -1,14 +1,14 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useActionState, useEffect } from "react";
+import { useFormStatus } from "react-dom";
 import { getRecommendations } from "@/app/actions";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { Lightbulb, ThumbsUp } from "lucide-react";
-import { useEffect } from "react";
+import { Lightbulb } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const initialState = {
@@ -26,16 +26,22 @@ function SubmitButton() {
 }
 
 export function RecommendationTool() {
-  const [state, formAction] = useFormState(getRecommendations, initialState);
+  const [state, formAction] = useActionState(getRecommendations, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
-    if (state.error) {
-      toast({
-        variant: "destructive",
-        title: "An error occurred",
-        description: state.error,
-      });
+    if (state.error && (typeof state.error === 'string' || (typeof state.error === 'object' && (state.error.playingHistory || state.error.preferences)))) {
+      const errorMessages = typeof state.error === 'string'
+        ? state.error
+        : [...(state.error.playingHistory || []), ...(state.error.preferences || [])].join("\n");
+
+      if(errorMessages) {
+        toast({
+          variant: "destructive",
+          title: "An error occurred",
+          description: errorMessages,
+        });
+      }
     }
   }, [state.error, toast]);
 
