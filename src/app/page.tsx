@@ -11,19 +11,13 @@ import { Faq } from "@/components/faq";
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState("");
-  const [selectedGenre, setSelectedGenre] = useState<string | "all">("all");
-
-  const genres = ["all", ...Array.from(new Set(games.map((game) => game.genre)))];
 
   const filteredGames = useMemo(() => {
     return games
       .filter((game) =>
         game.title.toLowerCase().includes(searchTerm.toLowerCase())
-      )
-      .filter((game) =>
-        selectedGenre !== "all" ? game.genre === selectedGenre : true
       );
-  }, [searchTerm, selectedGenre]);
+  }, [searchTerm]);
 
   const featuredGames = useMemo(() => games.slice(0, 3), []);
 
@@ -90,18 +84,6 @@ export default function Home() {
                   aria-label="Search games by title"
                 />
               </div>
-              <div className="flex items-center gap-2 overflow-x-auto pb-2">
-                {genres.map((genre) => (
-                  <Button
-                    key={genre}
-                    variant={selectedGenre === genre ? "default" : "outline"}
-                    onClick={() => setSelectedGenre(genre)}
-                    className="capitalize shrink-0"
-                  >
-                    {genre}
-                  </Button>
-                ))}
-              </div>
             </div>
             {filteredGames.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -111,7 +93,7 @@ export default function Home() {
               </div>
             ) : (
               <div className="text-center py-16">
-                <p className="text-lg text-muted-foreground">No games found. Try a different search or filter.</p>
+                <p className="text-lg text-muted-foreground">No games found. Try a different search.</p>
               </div>
             )}
           </div>
