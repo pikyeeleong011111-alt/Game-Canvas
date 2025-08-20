@@ -116,7 +116,7 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     id: 13,
     title: 'Dolphin Reef',
     slug: 'dolphin-reef',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50042.png',
   },
   {
     id: 14,
