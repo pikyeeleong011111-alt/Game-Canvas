@@ -1,0 +1,93 @@
+export interface Game {
+  id: number;
+  title: string;
+  slug: string;
+  description: string;
+  thumbnail: string;
+  genre: 'Puzzle' | 'Action' | 'Strategy' | 'Adventure';
+  platform: 'Mobile' | 'Desktop' | 'Cross-platform';
+}
+
+export const games: Game[] = [
+  {
+    id: 1,
+    title: 'Cosmic Collapse',
+    slug: 'cosmic-collapse',
+    description: 'A mind-bending puzzle game where you manipulate gravity to guide a star through cosmic mazes.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Puzzle',
+    platform: 'Mobile',
+  },
+  {
+    id: 2,
+    title: 'Cyber Runner',
+    slug: 'cyber-runner',
+    description: 'Dash through a futuristic city, dodging obstacles and fighting rogue AI in this high-speed action game.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Action',
+    platform: 'Desktop',
+  },
+  {
+    id: 3,
+    title: 'Kingdoms of Ether',
+    slug: 'kingdoms-of-ether',
+    description: 'Build your empire, train your army, and conquer the floating islands of Ether in this epic strategy game.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Strategy',
+    platform: 'Cross-platform',
+  },
+  {
+    id: 4,
+    title: 'The Lost Compass',
+    slug: 'the-lost-compass',
+    description: 'Embark on a grand adventure to find a mythical artifact, solving ancient riddles along the way.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Adventure',
+    platform: 'Desktop',
+  },
+  {
+    id: 5,
+    title: 'HexaGrid',
+    slug: 'hexagrid',
+    description: 'A challenging puzzle game that requires you to connect hexagonal nodes to create complex patterns.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Puzzle',
+    platform: 'Mobile',
+  },
+  {
+    id: 6,
+    title: 'Void Strike',
+    slug: 'void-strike',
+    description: 'A fast-paced arena shooter where you battle other players in zero-gravity environments.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Action',
+    platform: 'Cross-platform',
+  },
+   {
+    id: 7,
+    title: 'Galactic Empires',
+    slug: 'galactic-empires',
+    description: 'Forge a star-spanning dominion in a vast galaxy, engaging in diplomacy, trade, and warfare.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Strategy',
+    platform: 'Desktop',
+  },
+  {
+    id: 8,
+    title: 'Chronicles of Lyra',
+    slug: 'chronicles-of-lyra',
+    description: 'Uncover the secrets of a forgotten world in this story-rich adventure with captivating characters.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Adventure',
+    platform: 'Mobile',
+  },
+  {
+    id: 9,
+    title: 'Block Breaker Deluxe',
+    slug: 'block-breaker-deluxe',
+    description: 'A modern take on a classic brick-breaking game with stunning visuals and power-ups.',
+    thumbnail: 'https://placehold.co/600x400.png',
+    genre: 'Action',
+    platform: 'Mobile',
+  },
+];
