@@ -165,4 +165,40 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     slug: 'aladdin-wishes',
     thumbnail: 'https://placehold.co/200x200.png',
   },
+  {
+    id: 22,
+    title: 'A Night Out',
+    slug: 'a-night-out',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 23,
+    title: 'Samurai',
+    slug: 'samurai',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 24,
+    title: 'Battle World',
+    slug: 'battle-world',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 25,
+    title: 'Halloween Fortune',
+    slug: 'halloween-fortune',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 26,
+    title: '2 Crazy',
+    slug: '2-crazy',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 27,
+    title: 'White Riches',
+    slug: 'white-riches',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
 ]
