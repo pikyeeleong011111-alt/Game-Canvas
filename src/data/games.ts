@@ -1,3 +1,4 @@
+
 export interface Game {
   id: number;
   title: string;
@@ -109,7 +110,7 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     id: 12,
     title: 'Cleopatra',
     slug: 'cleopatra',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50188.png',
   },
   {
     id: 13,
