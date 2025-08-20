@@ -16,6 +16,12 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'gth.megah5.com',
+        port: '',
+        pathname: '/**',
+      }
     ],
   },
 };

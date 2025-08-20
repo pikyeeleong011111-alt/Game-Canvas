@@ -97,7 +97,7 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     id: 10,
     title: 'Beast of Wealth',
     slug: 'beast-of-wealth',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50189.png',
   },
   {
     id: 11,
