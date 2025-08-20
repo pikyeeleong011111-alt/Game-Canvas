@@ -129,4 +129,40 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     slug: 'boy-kings-treasure',
     thumbnail: 'https://placehold.co/200x200.png',
   },
+  {
+    id: 16,
+    title: 'Great Blue',
+    slug: 'great-blue',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 17,
+    title: 'Wealthy Snake',
+    slug: 'wealthy-snake',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 18,
+    title: 'Panther Moon',
+    slug: 'panther-moon',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 19,
+    title: 'Iceland',
+    slug: 'iceland',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 20,
+    title: '5 Dragons',
+    slug: '5-dragons',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 21,
+    title: 'Aladdin Wishes',
+    slug: 'aladdin-wishes',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
 ]
