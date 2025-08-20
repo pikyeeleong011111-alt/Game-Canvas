@@ -201,4 +201,40 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     slug: 'white-riches',
     thumbnail: 'https://placehold.co/200x200.png',
   },
+  {
+    id: 28,
+    title: 'Zombie Carnival',
+    slug: 'zombie-carnival',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 29,
+    title: 'Sea World',
+    slug: 'sea-world',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 30,
+    title: 'Green Light',
+    slug: 'green-light',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 31,
+    title: 'Chinese New Year',
+    slug: 'chinese-new-year',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 32,
+    title: 'Wolf Run',
+    slug: 'wolf-run',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
+  {
+    id: 33,
+    title: 'Legend of the White Snake Lady',
+    slug: 'legend-of-the-white-snake-lady',
+    thumbnail: 'https://placehold.co/200x200.png',
+  },
 ]
