@@ -17,8 +17,8 @@ export function Header() {
           Contact Us
         </Link>
       </nav>
-      <nav className="ml-auto flex gap-4 sm:gap-6 items-center">
-        <Button size="sm" className="hidden md:flex">
+      <nav className="ml-auto flex gap-2 sm:gap-4 items-center">
+        <Button size="sm">
           Join Now
         </Button>
         <Sheet>
@@ -44,9 +44,6 @@ export function Header() {
               >
                 Contact Us
               </Link>
-              <Button size="lg" className="mt-4">
-                Join Now
-              </Button>
             </div>
           </SheetContent>
         </Sheet>
