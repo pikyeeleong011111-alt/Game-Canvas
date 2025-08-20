@@ -38,7 +38,7 @@ export default function Home() {
                   Megah5 Papua – New Gaming Platform with Rewards
                 </h1>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                  Explore our vast collection of MEGAH5 games. Find new adventures, solve puzzles, and challenge your friends.
+                  Megah5 brings Papua a new online gaming platform. Enjoy free games, daily rewards, and exciting local entertainment. Join now and start playing!
                 </p>
               </div>
             </div>
