@@ -11,7 +11,7 @@ export interface Game {
 export const games: Game[] = [
   {
     id: 1,
-    title: 'Cosmic Collapse',
+    title: 'MEGAH5 Cosmic Collapse',
     slug: 'cosmic-collapse',
     description: 'A mind-bending puzzle game where you manipulate gravity to guide a star through cosmic mazes.',
     thumbnail: 'https://placehold.co/600x400.png',
