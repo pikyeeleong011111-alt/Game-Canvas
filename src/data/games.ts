@@ -29,7 +29,7 @@ export const games: Game[] = [
   },
   {
     id: 3,
-    title: 'Kingdoms of Ether',
+    title: 'MEGAH5 Kingdoms of Ether',
     slug: 'kingdoms-of-ether',
     description: 'Build your empire, train your army, and conquer the floating islands of Ether in this epic strategy game.',
     thumbnail: 'https://placehold.co/600x400.png',
