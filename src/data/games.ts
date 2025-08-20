@@ -22,7 +22,7 @@ export const games: Game[] = [
     id: 2,
     title: 'MEGAH5 Cyber Runner',
     slug: 'cyber-runner',
-    description: 'Dash through a futuristic city, dodging obstacles and fighting rogue AI in this high-speed action game.',
+    description: 'MEGAH5 Cyber Runner is a fast-paced action game set in a neon cyber world, where you dash, jump, and survive futuristic challenges.',
     thumbnail: 'https://placehold.co/600x400.png',
     genre: 'Action',
     platform: 'Desktop',
