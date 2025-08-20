@@ -103,7 +103,7 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     id: 11,
     title: 'Boxing Showdown',
     slug: 'boxing-showdown',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/55011.png',
   },
   {
     id: 12,
