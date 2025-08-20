@@ -8,6 +8,7 @@ import { games } from "@/data/games";
 import type { Game } from "@/data/games";
 import { RecommendationTool } from "@/components/recommendation-tool";
 import { Separator } from "@/components/ui/separator";
+import { Faq } from "@/components/faq";
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState("");
@@ -123,6 +124,14 @@ export default function Home() {
       <section id="recommendations" className="w-full py-12 md:py-24 lg:py-32">
         <div className="container px-4 md:px-6">
           <RecommendationTool />
+        </div>
+      </section>
+
+      <Separator className="my-12" />
+
+      <section id="faq" className="w-full py-12 md:py-24 lg:py-32">
+        <div className="container px-4 md:px-6">
+          <Faq />
         </div>
       </section>
     </div>
