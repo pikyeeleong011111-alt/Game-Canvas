@@ -20,7 +20,7 @@ export const games: Game[] = [
   },
   {
     id: 2,
-    title: 'Cyber Runner',
+    title: 'MEGAH5 Cyber Runner',
     slug: 'cyber-runner',
     description: 'Dash through a futuristic city, dodging obstacles and fighting rogue AI in this high-speed action game.',
     thumbnail: 'https://placehold.co/600x400.png',
