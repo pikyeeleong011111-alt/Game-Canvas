@@ -7,13 +7,15 @@ export function Header() {
       <Link href="/" className="flex items-center justify-center" prefetch={false}>
         <span className="text-lg font-semibold">MEGAH5</span>
       </Link>
-      <nav className="ml-auto flex gap-4 sm:gap-6 items-center">
-        <Link href="#" className="text-sm font-medium hover:underline underline-offset-4" prefetch={false}>
+      <nav className="ml-6 hidden md:flex gap-4 sm:gap-6 items-center">
+        <Link href="/about" className="text-sm font-medium hover:underline underline-offset-4" prefetch={false}>
           About Us
         </Link>
-        <Link href="#" className="text-sm font-medium hover:underline underline-offset-4" prefetch={false}>
+        <Link href="/contact" className="text-sm font-medium hover:underline underline-offset-4" prefetch={false}>
           Contact Us
         </Link>
+      </nav>
+      <nav className="ml-auto flex gap-4 sm:gap-6 items-center">
         <Button size="sm">
           Join Now
         </Button>
