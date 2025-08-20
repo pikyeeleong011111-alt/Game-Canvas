@@ -35,7 +35,7 @@ export default function Home() {
             <div className="flex flex-col justify-center space-y-4">
               <div className="space-y-2">
                 <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline">
-                  Discover Your Next Favorite Game
+                  Megah5 Papua – New Gaming Platform with Rewards
                 </h1>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl">
                   Explore our vast collection of MEGAH5 games. Find new adventures, solve puzzles, and challenge your friends.
