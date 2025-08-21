@@ -18,7 +18,7 @@ export default function AboutPage() {
           <div className="grid gap-8 md:grid-cols-2 lg:gap-16 items-center">
             <div>
               <Image
-                src="https://placehold.co/600x400.png"
+                src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755755168/raw_kmonc1.png"
                 width={600}
                 height={400}
                 alt="Our Mission"
