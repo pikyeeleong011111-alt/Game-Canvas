@@ -82,7 +82,7 @@ export default function AboutPage() {
               </div>
               <div className="flex flex-col items-center space-y-2">
                 <Avatar className="h-24 w-24">
-                  <AvatarImage src="https://placehold.co/100x100.png" />
+                  <AvatarImage src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755756165/raw_gfctoe.png" />
                   <AvatarFallback>SA</AvatarFallback>
                 </Avatar>
                 <h3 className="font-semibold">Sarah Adams</h3>
