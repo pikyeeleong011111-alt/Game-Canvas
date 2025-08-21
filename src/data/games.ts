@@ -33,7 +33,7 @@ export const games: Game[] = [
     title: 'MEGAH5 Kingdoms of Ether',
     slug: 'kingdoms-of-ether',
     description: 'Enter MEGAH5 Kingdoms of Ether – a magical world of strategy, alliances, and epic battles powered by the essence of ether.',
-    thumbnail: 'https://placehold.co/600x400.png',
+    thumbnail: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755606737/photo_2025-08-19_19-31-57_soe5c8.jpg',
     genre: 'Strategy',
     platform: 'Cross-platform',
   },
