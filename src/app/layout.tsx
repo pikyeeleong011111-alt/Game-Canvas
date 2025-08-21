@@ -6,8 +6,9 @@ import { Toaster } from "@/components/ui/toaster";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "MEGAH5 - Megah5 Papua – New Gaming Platform with Rewards",
-  description: "A showcase of MEGAH5 games with personalized recommendations.",
+  title: "Megah5 Papua – New Gaming Platform with Rewards",
+  description: "Megah5 brings Papua a new online gaming platform. Enjoy free games, daily rewards, and exciting local entertainment. Join now and start playing!",
+  keywords: "megah5,Megah5 apk download ios,megah5 login,megah5 app,megah5 slot",
 };
 
 export default function RootLayout({
