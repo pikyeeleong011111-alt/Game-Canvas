@@ -66,7 +66,7 @@ export default function AboutPage() {
               </div>
               <div className="flex flex-col items-center space-y-2">
                 <Avatar className="h-24 w-24">
-                  <AvatarImage src="https://placehold.co/100x100.png" />
+                  <AvatarImage src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755755717/raw_oxd0cc.png" />
                   <AvatarFallback>JS</AvatarFallback>
                 </Avatar>
                 <h3 className="font-semibold">Jane Smith</h3>
