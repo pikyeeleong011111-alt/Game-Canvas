@@ -19,7 +19,7 @@ export function Header() {
       </nav>
       <nav className="ml-auto flex gap-2 sm:gap-4 items-center">
         <Button size="sm" asChild>
-          <Link href="https://wintru7.bet/gameList/MG888H5/SLOT/0/0">Join Now</Link>
+          <Link href="https://heylink.me/truspin">Join Now</Link>
         </Button>
         <Sheet>
           <SheetTrigger asChild>
