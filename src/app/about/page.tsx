@@ -58,7 +58,7 @@ export default function AboutPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               <div className="flex flex-col items-center space-y-2">
                 <Avatar className="h-24 w-24">
-                  <AvatarImage src="https://placehold.co/100x100.png" />
+                  <AvatarImage src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755755698/raw_pkwpbb.png" />
                   <AvatarFallback>JD</AvatarFallback>
                 </Avatar>
                 <h3 className="font-semibold">John Doe</h3>
