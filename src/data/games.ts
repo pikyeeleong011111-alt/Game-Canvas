@@ -14,7 +14,7 @@ export const games: Game[] = [
     id: 1,
     title: 'MEGAH5 Cosmic Collapse',
     slug: 'cosmic-collapse',
-    description: 'A mind-bending puzzle game where you manipulate gravity to guide a star through cosmic mazes.',
+    description: 'MEGAH5 presents a mind-bending puzzle challenge where players control gravity to navigate a star through mysterious cosmic mazes.',
     thumbnail: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755591734/Untitled_design_s6y7xa.png',
     genre: 'Puzzle',
     platform: 'Mobile',
