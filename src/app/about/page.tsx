@@ -74,7 +74,7 @@ export default function AboutPage() {
               </div>
               <div className="flex flex-col items-center space-y-2">
                 <Avatar className="h-24 w-24">
-                  <AvatarImage src="https://placehold.co/100x100.png" />
+                  <AvatarImage src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755756035/raw_mnchph.png" />
                   <AvatarFallback>MP</AvatarFallback>
                 </Avatar>
                 <h3 className="font-semibold">Michael Page</h3>
