@@ -23,7 +23,7 @@ export function SimpleGameCard({ game }: SimpleGameCardProps) {
           data-ai-hint="slot game"
         />
         <h3 className="font-semibold text-center text-sm">{game.title}</h3>
-        <Button asChild variant="default" className="w-full bg-black hover:bg-gray-800 text-white uppercase text-xs py-1 h-auto rounded-full">
+        <Button asChild variant="default" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground uppercase text-xs py-1 h-auto rounded-full font-bold">
           <Link href="#">Play</Link>
         </Button>
     </div>
