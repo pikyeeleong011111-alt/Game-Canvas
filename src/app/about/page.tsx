@@ -43,7 +43,7 @@ export default function AboutPage() {
             </div>
             <div className="md:order-1">
               <Image
-                src="https://placehold.co/600x400.png"
+                src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755755355/raw_jqi6wf.png"
                 width={600}
                 height={400}
                 alt="Our Vision"
