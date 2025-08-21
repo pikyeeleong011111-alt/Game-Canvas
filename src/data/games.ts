@@ -128,19 +128,19 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     id: 15,
     title: 'Boy King\'s Treasure',
     slug: 'boy-kings-treasure',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50032.png',
   },
   {
     id: 16,
     title: 'Great Blue',
     slug: 'great-blue',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50022.png',
   },
   {
     id: 17,
     title: 'Wealthy Snake',
     slug: 'wealthy-snake',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50183.png',
   },
   {
     id: 18,
