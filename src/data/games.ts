@@ -170,19 +170,19 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     id: 22,
     title: 'A Night Out',
     slug: 'a-night-out',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50121.png',
   },
   {
     id: 23,
     title: 'Samurai',
     slug: 'samurai',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50181.png',
   },
   {
     id: 24,
     title: 'Battle World',
     slug: 'battle-world',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50165.png',
   },
   {
     id: 25,
