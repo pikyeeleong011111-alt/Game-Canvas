@@ -75,7 +75,7 @@ export function GameCard({ game, isFeatured = false }: GameCardProps) {
       </CardHeader>
       <CardFooter className="mt-auto flex justify-between items-center">
         <Button asChild variant="default" className="bg-primary hover:bg-primary/90">
-          <Link href="#">Play Now</Link>
+          <Link href="https://wintru7.bet/gameList/MG888H5/SLOT/0/0">Play Now</Link>
         </Button>
         <DropdownMenu>
           <DropdownMenuTrigger asChild>

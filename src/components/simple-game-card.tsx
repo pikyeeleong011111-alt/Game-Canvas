@@ -24,7 +24,7 @@ export function SimpleGameCard({ game }: SimpleGameCardProps) {
         />
         <h3 className="font-semibold text-center text-sm">{game.title}</h3>
         <Button asChild variant="default" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground uppercase text-xs py-1 h-auto rounded-full font-bold">
-          <Link href="#">Play</Link>
+          <Link href="https://wintru7.bet/gameList/MG888H5/SLOT/0/0">Play</Link>
         </Button>
     </div>
   );
