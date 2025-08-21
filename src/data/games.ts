@@ -122,7 +122,7 @@ export const newGames: Omit<Game, 'description' | 'platform' | 'genre'>[] = [
     id: 14,
     title: 'Dragon Strike',
     slug: 'dragon-strike',
-    thumbnail: 'https://placehold.co/200x200.png',
+    thumbnail: 'https://gth.megah5.com/thumbs/web/50043.png',
   },
   {
     id: 15,
