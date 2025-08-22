@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Share2 } from "lucide-react";
+import { Share2, Download } from "lucide-react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -55,9 +55,9 @@ export function GameCard({ game, isFeatured = false }: GameCardProps) {
           className="object-cover w-full"
           data-ai-hint={`${game.genre.toLowerCase()} game`}
         />
-        <Badge 
+        <Badge
           variant={
-            game.genre === 'Action' ? 'destructive' : 
+            game.genre === 'Action' ? 'destructive' :
             game.genre === 'Puzzle' ? 'default' :
             game.genre === 'Strategy' ? 'secondary' :
             'outline'
@@ -74,9 +74,16 @@ export function GameCard({ game, isFeatured = false }: GameCardProps) {
         <CardDescription>{game.description}</CardDescription>
       </CardHeader>
       <CardFooter className="mt-auto flex justify-between items-center">
-        <Button asChild variant="default" className="bg-primary hover:bg-primary/90">
-          <Link href="https://wintru7.bet/gameList/MG888H5/SLOT/0/0">Play Now</Link>
-        </Button>
+        <div className="flex gap-2">
+            <Button asChild variant="default" className="bg-primary hover:bg-primary/90">
+              <Link href="https://wintru7.bet/gameList/MG888H5/SLOT/0/0">Play Now</Link>
+            </Button>
+            {game.slug === 'cosmic-collapse' && (
+                <Button asChild variant="outline">
+                    <Link href="https://wintru7.bet/gameList/MG888H5/SLOT/0/0">Download Now</Link>
+                </Button>
+            )}
+        </div>
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <Button variant="ghost" size="icon">
