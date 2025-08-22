@@ -80,7 +80,7 @@ export function GameCard({ game, isFeatured = false }: GameCardProps) {
             </Button>
             {game.slug === 'cosmic-collapse' && (
                 <Button asChild variant="outline">
-                    <Link href="https://wintru7.bet/gameList/MG888H5/SLOT/0/0">Download Now</Link>
+                    <Link href="https://mgh5.megah5.com">Download Now</Link>
                 </Button>
             )}
         </div>
